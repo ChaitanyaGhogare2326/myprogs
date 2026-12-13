@@ -42,7 +42,7 @@ arr[0] = 100
 print("After update:", arr)
 '''
 
-MANUAL['A1'] = r'''
+CODE['Aa1'] = r'''
 def insert(arr, index, value):
     return arr[:index] + [value] + arr[index:]
 
@@ -86,7 +86,7 @@ for x in [a, b]:
     print(x.T)
 '''
 
-MANUAL['A2'] = r'''
+CODE['Aa2'] = r'''
 def total(values):
     s = 0
     for v in values:
@@ -156,7 +156,7 @@ print(df.dtypes)
 print(df.shape)
 '''
 
-MANUAL['A3'] = r'''
+CODE['Aa3'] = r'''
 def to_value(text):
     if text == "":
         return None
