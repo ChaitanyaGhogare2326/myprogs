@@ -17,8 +17,7 @@ STUDENT_CSV = """RollNo,Name,Gender,Hours,Marks,Attendance
 11,Vikas,M,9,99,15
 """
 
-CODE = {}      # library version
-MANUAL = {}    # user-defined function version
+CODE = {}    # A1, B1 = library version    Aa1, Bb1 = user-defined version
 TITLE = {}
 
 # ============================================================
@@ -42,6 +41,9 @@ arr[0] = 100
 print("After update:", arr)
 '''
 
+# ============================================================
+# Aa1 : numpy_insert_delete_update (user-defined)
+# ============================================================
 CODE['Aa1'] = r'''
 def insert(arr, index, value):
     return arr[:index] + [value] + arr[index:]
@@ -86,6 +88,9 @@ for x in [a, b]:
     print(x.T)
 '''
 
+# ============================================================
+# Aa2 : numpy_1d_2d_operations (user-defined)
+# ============================================================
 CODE['Aa2'] = r'''
 def total(values):
     s = 0
@@ -156,6 +161,9 @@ print(df.dtypes)
 print(df.shape)
 '''
 
+# ============================================================
+# Aa3 : pandas_read_csv (user-defined)
+# ============================================================
 CODE['Aa3'] = r'''
 def to_value(text):
     if text == "":
@@ -224,7 +232,10 @@ print("Median:", data.median())
 print("Mode:", data.mode().tolist())
 '''
 
-MANUAL['A4'] = r'''
+# ============================================================
+# Aa4 : mean_median_mode (user-defined)
+# ============================================================
+CODE['Aa4'] = r'''
 def total(values):
     s = 0
     for v in values:
@@ -298,7 +309,10 @@ plt.title("Pie Chart of Sales")
 plt.show()
 '''
 
-MANUAL['A5'] = r'''
+# ============================================================
+# Aa5 : bar_line_pie_chart (user-defined)
+# ============================================================
+CODE['Aa5'] = r'''
 import matplotlib.pyplot as plt
 
 def total(values):
@@ -367,7 +381,10 @@ print("Discrete:", discrete)
 print("Continuous:", continuous)
 '''
 
-MANUAL['A6'] = r'''
+# ============================================================
+# Aa6 : discrete_continuous (user-defined)
+# ============================================================
+CODE['Aa6'] = r'''
 def is_continuous(values):
     for v in values:
         if type(v) != float:
@@ -416,7 +433,10 @@ z = (x - x.mean()) / x.std()
 print("Z-score:", z)
 '''
 
-MANUAL['A7'] = r'''
+# ============================================================
+# Aa7 : normalization_standardization (user-defined)
+# ============================================================
+CODE['Aa7'] = r'''
 def total(values):
     s = 0
     for v in values:
@@ -497,7 +517,10 @@ df.hist()
 plt.show()
 '''
 
-MANUAL['A8'] = r'''
+# ============================================================
+# Aa8 : eda_basic (user-defined)
+# ============================================================
+CODE['Aa8'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -679,7 +702,10 @@ plt.legend()
 plt.show()
 '''
 
-MANUAL['A9'] = r'''
+# ============================================================
+# Aa9 : histogram_scatter_plot (user-defined)
+# ============================================================
+CODE['Aa9'] = r'''
 import matplotlib.pyplot as plt
 
 def minimum(values):
@@ -750,7 +776,10 @@ plt.title("Monthly Sales - Donut Chart")
 plt.show()
 '''
 
-MANUAL['A10'] = r'''
+# ============================================================
+# Aa10 : area_donut_chart (user-defined)
+# ============================================================
+CODE['Aa10'] = r'''
 import matplotlib.pyplot as plt
 
 def total(values):
@@ -795,7 +824,10 @@ plt.ylabel("Values")
 plt.show()
 '''
 
-MANUAL['A11'] = r'''
+# ============================================================
+# Aa11 : box_plot (user-defined)
+# ============================================================
+CODE['Aa11'] = r'''
 import matplotlib.pyplot as plt
 
 def sort_list(values):
@@ -859,7 +891,10 @@ plt.ylabel("Score")
 plt.show()
 '''
 
-MANUAL['A12'] = r'''
+# ============================================================
+# Aa12 : bubble_plot (user-defined)
+# ============================================================
+CODE['Aa12'] = r'''
 import matplotlib.pyplot as plt
 
 def bubble_sizes(values, scale):
@@ -905,7 +940,10 @@ plt.title("Exam Scores")
 plt.show()
 '''
 
-MANUAL['A13'] = r'''
+# ============================================================
+# Aa13 : heatmap_exam_scores (user-defined)
+# ============================================================
+CODE['Aa13'] = r'''
 import matplotlib.pyplot as plt
 
 def heatmap(matrix, xnames, ynames, cmap):
@@ -958,7 +996,10 @@ plt.ylabel("Distance")
 plt.show()
 '''
 
-MANUAL['A14'] = r'''
+# ============================================================
+# Aa14 : dendrogram_plot (user-defined)
+# ============================================================
+CODE['Aa14'] = r'''
 import matplotlib.pyplot as plt
 
 def distance(a, b):
@@ -1029,7 +1070,10 @@ plt.title("Venn Diagram")
 plt.show()
 '''
 
-MANUAL['A15'] = r'''
+# ============================================================
+# Aa15 : venn_diagram (user-defined)
+# ============================================================
+CODE['Aa15'] = r'''
 import matplotlib.pyplot as plt
 
 def difference(a, b):
@@ -1090,7 +1134,10 @@ plt.axis("off")
 plt.show()
 '''
 
-MANUAL['A16'] = r'''
+# ============================================================
+# Aa16 : tree_map (user-defined)
+# ============================================================
+CODE['Aa16'] = r'''
 import matplotlib.pyplot as plt
 
 def total(values):
@@ -1155,7 +1202,10 @@ ax.set_zlabel("Z")
 plt.show()
 '''
 
-MANUAL['A17'] = r'''
+# ============================================================
+# Aa17 : scatter_3d (user-defined)
+# ============================================================
+CODE['Aa17'] = r'''
 import matplotlib.pyplot as plt
 
 def total(values):
@@ -1220,7 +1270,10 @@ print(df)
 print(df.isnull().sum())
 '''
 
-MANUAL['A18'] = r'''
+# ============================================================
+# Aa18 : missing_duplicates (user-defined)
+# ============================================================
+CODE['Aa18'] = r'''
 def to_value(text):
     if text == "":
         return None
@@ -1359,7 +1412,10 @@ plt.tight_layout()
 plt.show()
 '''
 
-MANUAL['A19'] = r'''
+# ============================================================
+# Aa19 : four_visualizations (user-defined)
+# ============================================================
+CODE['Aa19'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -1472,7 +1528,10 @@ sns.heatmap(df.corr(numeric_only=True), annot=True)
 plt.show()
 '''
 
-MANUAL['A20'] = r'''
+# ============================================================
+# Aa20 : eda_full_report (user-defined)
+# ============================================================
+CODE['Aa20'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -1649,7 +1708,10 @@ for x in [a, b, c]:
     print(x)
 '''
 
-MANUAL['B1'] = r'''
+# ============================================================
+# Bb1 : numpy_1d_2d_3d (user-defined)
+# ============================================================
+CODE['Bb1'] = r'''
 def shape(x):
     result = []
     while type(x) == list:
@@ -1682,7 +1744,10 @@ print("Median:", np.median(data))
 print("Mode:", pd.Series(data).mode()[0])
 '''
 
-MANUAL['B2'] = r'''
+# ============================================================
+# Bb2 : mean_median_mode_numpy_pandas (user-defined)
+# ============================================================
+CODE['Bb2'] = r'''
 def total(values):
     s = 0
     for v in values:
@@ -1750,7 +1815,10 @@ for col in ["Hours", "Marks", "Attendance"]:
     print("Outliers in", col, ":", out[col].tolist())
 '''
 
-MANUAL['B4'] = r'''
+# ============================================================
+# Bb4 : missing_outliers (user-defined)
+# ============================================================
+CODE['Bb4'] = r'''
 def to_value(text):
     if text == "":
         return None
@@ -1850,7 +1918,10 @@ plt.title("Correlation Matrix")
 plt.show()
 '''
 
-MANUAL['B5'] = r'''
+# ============================================================
+# Bb5 : correlation_heatmap (user-defined)
+# ============================================================
+CODE['Bb5'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -1954,7 +2025,10 @@ plt.title("Spread and Outliers")
 plt.show()
 '''
 
-MANUAL['B6'] = r'''
+# ============================================================
+# Bb6 : box_plot_outliers (user-defined)
+# ============================================================
+CODE['Bb6'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -2052,7 +2126,10 @@ df["Zscore"] = (m - m.mean()) / m.std()
 print(df)
 '''
 
-MANUAL['B9'] = r'''
+# ============================================================
+# Bb9 : minmax_zscore (user-defined)
+# ============================================================
+CODE['Bb9'] = r'''
 def total(values):
     s = 0
     for v in values:
@@ -2112,7 +2189,10 @@ print(df.groupby("Gender")["Marks"].mean())
 print(df.groupby("Gender")["Marks"].agg(["count", "min", "max", "sum"]))
 '''
 
-MANUAL['B10'] = r'''
+# ============================================================
+# Bb10 : filter_group_aggregate (user-defined)
+# ============================================================
+CODE['Bb10'] = r'''
 def to_value(text):
     if text == "":
         return None
@@ -2215,7 +2295,10 @@ print(df.isnull().sum())
 print(df)
 '''
 
-MANUAL['B11'] = r'''
+# ============================================================
+# Bb11 : impute_mean_median (user-defined)
+# ============================================================
+CODE['Bb11'] = r'''
 def to_value(text):
     if text == "":
         return None
@@ -2331,7 +2414,10 @@ plt.title("Gender Proportion")
 plt.show()
 '''
 
-MANUAL['B12'] = r'''
+# ============================================================
+# Bb12 : donut_chart_categorical (user-defined)
+# ============================================================
+CODE['Bb12'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -2422,7 +2508,10 @@ plt.title("Skewness")
 plt.show()
 '''
 
-MANUAL['B13'] = r'''
+# ============================================================
+# Bb13 : skewness (user-defined)
+# ============================================================
+CODE['Bb13'] = r'''
 import matplotlib.pyplot as plt
 
 def total(values):
@@ -2511,7 +2600,10 @@ plt.title("Missing Values")
 plt.show()
 '''
 
-MANUAL['B14'] = r'''
+# ============================================================
+# Bb14 : heatmap_missing_values (user-defined)
+# ============================================================
+CODE['Bb14'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -2597,7 +2689,10 @@ sns.heatmap(df.corr(numeric_only=True), annot=True)
 plt.show()
 '''
 
-MANUAL['B15'] = r'''
+# ============================================================
+# Bb15 : eda_kaggle (user-defined)
+# ============================================================
+CODE['Bb15'] = r'''
 import matplotlib.pyplot as plt
 
 def to_value(text):
@@ -2799,160 +2894,493 @@ def _key(name):
     raise ValueError("Not found: " + name + ". Run myprogs.programs()")
 
 
+def _short(k):
+    """A4 -> Aa4, B4 -> Bb4 (user-defined version)."""
+    return k[0] + k[0].lower() + k[1:]
+
+
 def programs():
     """List every program."""
+    print(f"{'CODE':<6}{'USER':<6}{'NAME':<34}TITLE")
     for k, n in NAMES.items():
-        print(f"{k:<4} {n:<32} {TITLE[k]}")
+        print(f"{k:<6}{_short(k):<6}{n:<34}{TITLE[k]}")
     print("Repeated:", ", ".join(f"{a}={b}" for a, b in SAME.items()))
-    print('Add manual=True for user-defined functions: show("A4", manual=True)')
+    print('show("A4") = library code, show("Aa4") = user-defined function code')
 
 
-def _code(name, manual):
-    source = MANUAL if manual else CODE
-    return source[_key(name)].strip()
+def _code(name):
+    k = name.upper()
+    user = len(k) > 2 and k[0] in "AB" and k[1] == k[0]
+    if user:
+        name = k[1:]
+    key = _key(name)
+    if user:
+        key = _short(key)
+    return CODE[key].strip()
 
 
-def show(name, manual=False):
-    """Print the code. Example: show("A4") or show("A4", manual=True)."""
-    print(_code(name, manual))
+def show(name):
+    """Print the code. Example: show("A4") or show("Aa4")."""
+    print(_code(name))
 
 
-def load(name, manual=False):
+def load(name):
     """Put the code in a new Jupyter cell so you can edit it."""
     _files()
-    get_ipython().set_next_input(_code(name, manual))
+    get_ipython().set_next_input(_code(name))
 
 
-def run(name, manual=False):
+def run(name):
     _files()
-    exec(_code(name, manual), {"__name__": "__main__"})
+    exec(_code(name), {"__name__": "__main__"})
 
-def numpy_insert_delete_update(manual=False):
-    run('A1', manual)
-
-
-def numpy_1d_2d_operations(manual=False):
-    run('A2', manual)
+def numpy_insert_delete_update():
+    run('A1')
 
 
-def pandas_read_csv(manual=False):
-    run('A3', manual)
+def numpy_1d_2d_operations():
+    run('A2')
 
 
-def mean_median_mode(manual=False):
-    run('A4', manual)
+def pandas_read_csv():
+    run('A3')
 
 
-def bar_line_pie_chart(manual=False):
-    run('A5', manual)
+def mean_median_mode():
+    run('A4')
 
 
-def discrete_continuous(manual=False):
-    run('A6', manual)
+def bar_line_pie_chart():
+    run('A5')
 
 
-def normalization_standardization(manual=False):
-    run('A7', manual)
+def discrete_continuous():
+    run('A6')
 
 
-def eda_basic(manual=False):
-    run('A8', manual)
+def normalization_standardization():
+    run('A7')
 
 
-def histogram_scatter_plot(manual=False):
-    run('A9', manual)
+def eda_basic():
+    run('A8')
 
 
-def area_donut_chart(manual=False):
-    run('A10', manual)
+def histogram_scatter_plot():
+    run('A9')
 
 
-def box_plot(manual=False):
-    run('A11', manual)
+def area_donut_chart():
+    run('A10')
 
 
-def bubble_plot(manual=False):
-    run('A12', manual)
+def box_plot():
+    run('A11')
 
 
-def heatmap_exam_scores(manual=False):
-    run('A13', manual)
+def bubble_plot():
+    run('A12')
 
 
-def dendrogram_plot(manual=False):
-    run('A14', manual)
+def heatmap_exam_scores():
+    run('A13')
 
 
-def venn_diagram(manual=False):
-    run('A15', manual)
+def dendrogram_plot():
+    run('A14')
 
 
-def tree_map(manual=False):
-    run('A16', manual)
+def venn_diagram():
+    run('A15')
 
 
-def scatter_3d(manual=False):
-    run('A17', manual)
+def tree_map():
+    run('A16')
 
 
-def missing_duplicates(manual=False):
-    run('A18', manual)
+def scatter_3d():
+    run('A17')
 
 
-def four_visualizations(manual=False):
-    run('A19', manual)
+def missing_duplicates():
+    run('A18')
 
 
-def eda_full_report(manual=False):
-    run('A20', manual)
+def four_visualizations():
+    run('A19')
 
 
-def numpy_1d_2d_3d(manual=False):
-    run('B1', manual)
+def eda_full_report():
+    run('A20')
 
 
-def mean_median_mode_numpy_pandas(manual=False):
-    run('B2', manual)
+def numpy_1d_2d_3d():
+    run('B1')
 
 
-def missing_outliers(manual=False):
-    run('B4', manual)
+def mean_median_mode_numpy_pandas():
+    run('B2')
 
 
-def correlation_heatmap(manual=False):
-    run('B5', manual)
+def missing_outliers():
+    run('B4')
 
 
-def box_plot_outliers(manual=False):
-    run('B6', manual)
+def correlation_heatmap():
+    run('B5')
 
 
-def minmax_zscore(manual=False):
-    run('B9', manual)
+def box_plot_outliers():
+    run('B6')
 
 
-def filter_group_aggregate(manual=False):
-    run('B10', manual)
+def minmax_zscore():
+    run('B9')
 
 
-def impute_mean_median(manual=False):
-    run('B11', manual)
+def filter_group_aggregate():
+    run('B10')
 
 
-def donut_chart_categorical(manual=False):
-    run('B12', manual)
+def impute_mean_median():
+    run('B11')
 
 
-def skewness(manual=False):
-    run('B13', manual)
+def donut_chart_categorical():
+    run('B12')
 
 
-def heatmap_missing_values(manual=False):
-    run('B14', manual)
+def skewness():
+    run('B13')
 
 
-def eda_kaggle(manual=False):
-    run('B15', manual)
+def heatmap_missing_values():
+    run('B14')
+
+
+def eda_kaggle():
+    run('B15')
+
+
+# short names: myprogs.A4() and myprogs.Aa4()
+def A1():
+    run('A1')
+
+
+def Aa1():
+    run('Aa1')
+
+
+def A2():
+    run('A2')
+
+
+def Aa2():
+    run('Aa2')
+
+
+def A3():
+    run('A3')
+
+
+def Aa3():
+    run('Aa3')
+
+
+def A4():
+    run('A4')
+
+
+def Aa4():
+    run('Aa4')
+
+
+def A5():
+    run('A5')
+
+
+def Aa5():
+    run('Aa5')
+
+
+def A6():
+    run('A6')
+
+
+def Aa6():
+    run('Aa6')
+
+
+def A7():
+    run('A7')
+
+
+def Aa7():
+    run('Aa7')
+
+
+def A8():
+    run('A8')
+
+
+def Aa8():
+    run('Aa8')
+
+
+def A9():
+    run('A9')
+
+
+def Aa9():
+    run('Aa9')
+
+
+def A10():
+    run('A10')
+
+
+def Aa10():
+    run('Aa10')
+
+
+def A11():
+    run('A11')
+
+
+def Aa11():
+    run('Aa11')
+
+
+def A12():
+    run('A12')
+
+
+def Aa12():
+    run('Aa12')
+
+
+def A13():
+    run('A13')
+
+
+def Aa13():
+    run('Aa13')
+
+
+def A14():
+    run('A14')
+
+
+def Aa14():
+    run('Aa14')
+
+
+def A15():
+    run('A15')
+
+
+def Aa15():
+    run('Aa15')
+
+
+def A16():
+    run('A16')
+
+
+def Aa16():
+    run('Aa16')
+
+
+def A17():
+    run('A17')
+
+
+def Aa17():
+    run('Aa17')
+
+
+def A18():
+    run('A18')
+
+
+def Aa18():
+    run('Aa18')
+
+
+def A19():
+    run('A19')
+
+
+def Aa19():
+    run('Aa19')
+
+
+def A20():
+    run('A20')
+
+
+def Aa20():
+    run('Aa20')
+
+
+def B1():
+    run('B1')
+
+
+def Bb1():
+    run('Bb1')
+
+
+def B2():
+    run('B2')
+
+
+def Bb2():
+    run('Bb2')
+
+
+def B4():
+    run('B4')
+
+
+def Bb4():
+    run('Bb4')
+
+
+def B5():
+    run('B5')
+
+
+def Bb5():
+    run('Bb5')
+
+
+def B6():
+    run('B6')
+
+
+def Bb6():
+    run('Bb6')
+
+
+def B9():
+    run('B9')
+
+
+def Bb9():
+    run('Bb9')
+
+
+def B10():
+    run('B10')
+
+
+def Bb10():
+    run('Bb10')
+
+
+def B11():
+    run('B11')
+
+
+def Bb11():
+    run('Bb11')
+
+
+def B12():
+    run('B12')
+
+
+def Bb12():
+    run('Bb12')
+
+
+def B13():
+    run('B13')
+
+
+def Bb13():
+    run('Bb13')
+
+
+def B14():
+    run('B14')
+
+
+def Bb14():
+    run('Bb14')
+
+
+def B15():
+    run('B15')
+
+
+def Bb15():
+    run('Bb15')
+
+
+def B3():
+    run('B3')
+
+
+def Bb3():
+    run('Bb3')
+
+
+def B7():
+    run('B7')
+
+
+def Bb7():
+    run('Bb7')
+
+
+def B8():
+    run('B8')
+
+
+def Bb8():
+    run('Bb8')
+
+
+def B16():
+    run('B16')
+
+
+def Bb16():
+    run('Bb16')
+
+
+def B17():
+    run('B17')
+
+
+def Bb17():
+    run('Bb17')
+
+
+def B18():
+    run('B18')
+
+
+def Bb18():
+    run('Bb18')
+
+
+def B19():
+    run('B19')
+
+
+def Bb19():
+    run('Bb19')
+
+
+def B20():
+    run('B20')
+
+
+def Bb20():
+    run('Bb20')
 
 
 _files()
