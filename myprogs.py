@@ -886,3 +886,8 @@ if __name__ == '__main__':
         extract(args[1])
     else:
         print('Invalid choice')
+
+
+def programs():
+    for key, title in TITLE.items():
+        print(key, ':', title)
