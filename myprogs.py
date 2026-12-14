@@ -857,6 +857,10 @@ def show(key):
     print(CODE[key])
 
 
+def programs():
+    for key, title in TITLE.items():
+        print(key, ':', title)
+
 def extract(key):
     os.makedirs('extracted_ai', exist_ok=True)
     path = os.path.join('extracted_ai', key + '.py')
@@ -886,8 +890,3 @@ if __name__ == '__main__':
         extract(args[1])
     else:
         print('Invalid choice')
-
-
-def programs():
-    for key, title in TITLE.items():
-        print(key, ':', title)
